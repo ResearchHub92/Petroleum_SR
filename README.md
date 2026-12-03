@@ -68,7 +68,8 @@ If you utilize this framework or methodology in your academic work, please refer
 ```bibtex
 @article{petroleum_trade_resilience_2026,
   title={Structural Resilience in Global Petroleum Trade Networks: A Hierarchical Reinforcement Learning and Graph-Aware Approach},
-  author={omid sarhadbani},
+  author={omid sarhadbani}
+  email=omid.sarhadbani@gmail.com,
   year={2026}
 }
 
